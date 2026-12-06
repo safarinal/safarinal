@@ -1,11 +1,12 @@
 <!--
   Profile README for the special repository safarinal/safarinal.
   Everything in assets/ is self-made (animated SVG with CSS, dark + light variants).
-  Third-party services used: readme-typing-svg, skillicons.dev, github-profile-summary-cards,
+  Third-party services used: readme-typing-svg, github-profile-summary-cards,
   streak-stats, shields.io, komarev (view counter), Platane/snk (via .github/workflows/snake.yml).
+  The tech-stack badges are self-made (Python, Rust, Lean).
   TODO (fill in before / after publishing):
     - Email / X / blog: add real links in the Contact section when you want them public
-    - Agent-workflow repo and time-series reproduction repo: add cards when those repos are published
+    - Other public project cards: add them when those repositories are published
     - Santa 2026 solver must stay private until the competition ends (2027-01-28)
   Do not commit secrets, webhook URLs, personal paths or candidate data.
 -->
@@ -15,13 +16,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img alt="safarinal — time series, LLM, embodied AI, desktop tools" src="assets/banner-dark.svg" width="100%" />
+  <img alt="safarinal — Audio Models · Signal Processing · Unified Multimodal Models · Software Development" src="assets/banner-dark.svg" width="100%" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Forecasting+time+series%2C+one+walk-forward+split+at+a+time;Reproducing+papers+until+the+numbers+match;Building+native+Windows+tools+in+C%2B%2B20;Learning+multi-view+geometry+%26+embodied+AI" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=0284C7&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Forecasting+time+series%2C+one+walk-forward+split+at+a+time;Reproducing+papers+until+the+numbers+match;Building+native+Windows+tools+in+C%2B%2B20;Learning+multi-view+geometry+%26+embodied+AI" />
-  <img alt="Typing animation of current interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Forecasting+time+series%2C+one+walk-forward+split+at+a+time;Reproducing+papers+until+the+numbers+match;Building+native+Windows+tools+in+C%2B%2B20;Learning+multi-view+geometry+%26+embodied+AI" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=0284C7&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
+  <img alt="Typing animation of current interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
 </picture>
 
 <p>
@@ -40,23 +41,33 @@
 
 ## 👋 About me · 关于我
 
-I work on **time-series forecasting**, **large models** and **embodied / Physical AI**, and I like turning papers into running code. Outside research I build small native tools — a desktop organizer in C++20 and a verified file-exchange bridge for virtual machines.
+I work on **audio models**, **signal processing** and **unified multimodal models**, and I like turning ideas into running software. My current toolkit is **Python**, **Rust** and **Lean**. I also build small tools — a desktop organizer and a verified file-exchange bridge for virtual machines.
 
-我做**时序预测**、**大模型**和**具身智能**方向的学习与复现，也喜欢写一些小而完整的桌面工具。
+我做**音频模型**、**信号处理**和**多模态统一**方向的学习与开发，常用工具是 **Python**、**Rust** 和 **Lean**。也喜欢写一些小而完整的工具，比如桌面收纳和虚拟机文件交换。
 
 ## 🖥️ Currently learning · 正在学习
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal-style list: multi-view geometry, time-series paper reproduction, embodied / Physical AI" width="780" />
+  <img src="assets/terminal.svg" alt="Terminal-style block: audio models, signal processing, unified multimodal models; toolkit Python, Rust, Lean; public projects DeskGrid and vm-file-bridge" width="780" />
 </div>
 
 ## 🧰 Tech I actually use · 技术栈
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,cmake,java,spring,linux,git&amp;perline=8&amp;theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,cmake,java,spring,linux,git&amp;perline=8&amp;theme=light" />
-  <img alt="Python, PyTorch, C++, CMake, Java, Spring, Linux, Git" src="https://skillicons.dev/icons?i=py,pytorch,cpp,cmake,java,spring,linux,git&amp;perline=8&amp;theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img alt="Tech stack: Python, Rust, Lean" src="assets/stack-dark.svg" width="560" />
+</picture>
+</div>
+
+## 📐 A small Lean lemma · 一条 Lean 引理
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lean-theorem-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/lean-theorem-light.svg" />
+  <img alt="Lean 4 lemma: theorem add_comm' (a b : Nat) : a + b = b + a := Nat.add_comm a b" src="assets/lean-theorem-dark.svg" width="780" />
 </picture>
 </div>
 
@@ -85,9 +96,9 @@ I work on **time-series forecasting**, **large models** and **embodied / Physica
 </tr>
 </table>
 
-<div align="center"><sub>More on the way: time-series paper reproductions and Kaggle work will be published as separate repositories.<br/>时序论文复现与 Kaggle 项目整理好后会陆续公开。</sub></div>
+<div align="center"><sub>More on the way: paper reproductions and Kaggle work will be published as separate repositories.<br/>论文复现与 Kaggle 项目整理好后会陆续公开。</sub></div>
 
-<!-- TODO: add cards for the agent-workflow repo and the time-series reproduction repo once they are public. -->
+<!-- TODO: add cards for other public repositories once they are published. -->
 
 ## 📊 GitHub stats · 统计
 
