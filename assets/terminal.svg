@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="t d">
+<title id="t">Terminal: currently learning</title><desc id="d">A terminal-style block listing what safarinal is currently learning: multi-view geometry, time-series paper reproduction, embodied AI.</desc>
+<style>
+.ln{animation:rev .01s linear both}
+@keyframes rev{from{opacity:0}to{opacity:1}}
+.cur{animation:b 1s steps(2,start) infinite}@keyframes b{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="r"><rect width="900" height="330" rx="14"/></clipPath>
+<linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2740"/><stop offset="1" stop-color="#141d30"/></linearGradient></defs>
+<g clip-path="url(#r)"><rect width="900" height="330" fill="#0b1220"/><rect width="900" height="38" fill="url(#tb)"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="46" cy="19" r="6" fill="#ffbd2e"/><circle cx="68" cy="19" r="6" fill="#27c93f"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#94a3b8">currently learning — zsh</text>
+<text class="ln" style="animation-delay:0.2s" x="28" y="74" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#34d399">safarinal@github</tspan><tspan fill="#e2e8f0">:~$ </tspan><tspan fill="#22d3ee">whoami</tspan></text>
+<text class="ln" style="animation-delay:1.4s" x="28" y="101" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#cbd5e1">safarinal — time series · LLM · embodied AI · desktop tools</tspan></text>
+<text class="ln" style="animation-delay:2.4s" x="28" y="128" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#34d399">safarinal@github</tspan><tspan fill="#e2e8f0">:~$ </tspan><tspan fill="#22d3ee">cat currently_learning.txt</tspan></text>
+<text class="ln" style="animation-delay:3.6s" x="28" y="155" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#cbd5e1">  • multi-view geometry</tspan></text>
+<text class="ln" style="animation-delay:4.1s" x="28" y="182" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#cbd5e1">  • time-series paper reproduction</tspan></text>
+<text class="ln" style="animation-delay:4.6s" x="28" y="209" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#cbd5e1">  • embodied / Physical AI</tspan></text>
+<text class="ln" style="animation-delay:5.4s" x="28" y="236" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#34d399">safarinal@github</tspan><tspan fill="#e2e8f0">:~$ </tspan><tspan fill="#22d3ee">ls projects/</tspan></text>
+<text class="ln" style="animation-delay:6.6s" x="28" y="263" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#cbd5e1">DeskGrid/   vm-file-bridge/</tspan></text>
+<text class="ln cur" style="animation-delay:7.4s" x="28" y="290" font-family="'Cascadia Code','Fira Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" fill="#34d399">safarinal@github<tspan fill="#e2e8f0">:~$ </tspan><tspan fill="#22d3ee">█</tspan></text>
+<rect x=".5" y=".5" width="899" height="329" rx="14" fill="none" stroke="#fff" stroke-opacity=".12"/></g></svg>
