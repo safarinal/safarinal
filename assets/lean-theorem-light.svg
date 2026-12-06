@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="t d">
-<title id="t">A compilable Lean 4 lemma: add_comm'</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">A small Lean lemma · 一条 Lean 引理 — add_comm'</title>
 <desc id="d">Editor-style card showing the standard-library lemma theorem add_comm' (a b : Nat) : a + b = b + a := Nat.add_comm a b</desc>
 <style>
 .ln{animation:rev .01s linear both}
@@ -8,20 +8,30 @@
 @keyframes b{to{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><clipPath id="r"><rect width="900" height="280" rx="14"/></clipPath></defs>
+<defs><pattern id="bin" width="200" height="70" patternUnits="userSpaceOnUse"><text x="0" y="8" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0100110101101110010111011001011010010110</text><text x="0" y="18" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1101001010011010111000101101001101010011</text><text x="0" y="28" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0010111011001010011101100101101001101010</text><text x="0" y="38" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1011010010110100101011001011010110100101</text><text x="0" y="48" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0110101101001011010010110100101101011010</text><text x="0" y="58" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1001011010100101101001011010010110100101</text><text x="0" y="68" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0101101001011010010110100101101001011010</text></pattern>
+<clipPath id="r"><rect width="1200" height="360" rx="18"/></clipPath>
+<clipPath id="ed"><rect x="80" y="76" width="1040" height="240" rx="12"/></clipPath>
+</defs>
 <g clip-path="url(#r)">
-<rect width="900" height="280" fill="#f8fafc"/>
-<rect width="900" height="38" fill="#e8eef6"/>
-<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="46" cy="19" r="6" fill="#ffbd2e"/><circle cx="68" cy="19" r="6" fill="#27c93f"/>
-<text x="450.0" y="24" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#64748b">AddComm.lean — Lean 4</text>
+<rect width="1200" height="360" fill="#f7f7f8"/>
+<rect width="1200" height="360" fill="url(#bin)"/>
+<rect x="36" y="22" width="8" height="26" rx="2" fill="#0d0e0d"/>
+<text x="58" y="44" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#0d0e0d">📐 A small Lean lemma · 一条 Lean 引理</text>
+<g clip-path="url(#ed)">
+<rect x="80" y="76" width="1040" height="240" fill="#f4f5f7"/>
+<rect x="80" y="76" width="1040" height="38" fill="#ececed"/>
+<circle cx="104" cy="95" r="6" fill="#8a8a89"/><circle cx="126" cy="95" r="6" fill="#b0b0af"/><circle cx="148" cy="95" r="6" fill="#d4d4d3"/>
+<text x="600.0" y="100" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#8a8a89">AddComm.lean — Lean 4</text>
 
-<text x="36" y="80" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#64748b">1</text>
-<text x="36" y="114" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#64748b">2</text>
-<text x="36" y="148" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#64748b">3</text>
-<text x="36" y="182" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#64748b">4</text>
-<text class="ln" style="animation-delay:0.3s" x="52" y="80" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#64748b">-- AddComm.lean  ·  Lean 4  ·  Nat.add_comm from the standard library</tspan></text>
-<text class="ln" style="animation-delay:1.2s" x="52" y="114" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#7c3aed">theorem </tspan><tspan fill="#2563eb">add_comm' </tspan><tspan fill="#0b1220">(</tspan><tspan fill="#2563eb">a b </tspan><tspan fill="#0b1220">: </tspan><tspan fill="#047857">Nat</tspan><tspan fill="#0b1220">) : </tspan><tspan fill="#2563eb">a</tspan><tspan fill="#0b1220"> + </tspan><tspan fill="#2563eb">b</tspan><tspan fill="#0b1220"> = </tspan><tspan fill="#2563eb">b</tspan><tspan fill="#0b1220"> + </tspan><tspan fill="#2563eb">a</tspan><tspan fill="#0b1220"> :=</tspan></text>
-<text class="ln" style="animation-delay:2.2s" x="52" y="148" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#0b1220">  </tspan><tspan fill="#047857">Nat.add_comm </tspan><tspan fill="#2563eb">a b</tspan></text>
-<rect class="ln cur" style="animation-delay:3.0s" x="52" y="164" width="8" height="20" fill="#0284c7"/>
-<text x="52" y="230" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#64748b">A one-line wrapper around Nat.add_comm — it compiles in Lean 4 with the standard library, nothing more claimed.</text>
-<rect x=".5" y=".5" width="899" height="279" rx="14" fill="none" stroke="#bcd3e8"/></g></svg>
+<text x="116" y="146" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#8a8a89">1</text>
+<text x="116" y="180" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#8a8a89">2</text>
+<text x="116" y="214" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#8a8a89">3</text>
+<text x="116" y="248" text-anchor="end" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15" fill="#8a8a89">4</text>
+<text class="ln" style="animation-delay:0.3s" x="132" y="146" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#8a8a89">-- AddComm.lean  ·  Lean 4  ·  Nat.add_comm from the standard library</tspan></text>
+<text class="ln" style="animation-delay:1.2s" x="132" y="180" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#0d0e0d">theorem </tspan><tspan fill="#0d0e0d">add_comm' </tspan><tspan fill="#0d0e0d">(</tspan><tspan fill="#0d0e0d">a b </tspan><tspan fill="#0d0e0d">: </tspan><tspan fill="#575756">Nat</tspan><tspan fill="#0d0e0d">) : </tspan><tspan fill="#0d0e0d">a</tspan><tspan fill="#0d0e0d"> + </tspan><tspan fill="#0d0e0d">b</tspan><tspan fill="#0d0e0d"> = </tspan><tspan fill="#0d0e0d">b</tspan><tspan fill="#0d0e0d"> + </tspan><tspan fill="#0d0e0d">a</tspan><tspan fill="#0d0e0d"> :=</tspan></text>
+<text class="ln" style="animation-delay:2.2s" x="132" y="214" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="16" xml:space="preserve"><tspan fill="#0d0e0d">  </tspan><tspan fill="#575756">Nat.add_comm </tspan><tspan fill="#0d0e0d">a b</tspan></text>
+<rect class="ln cur" style="animation-delay:3.0s" x="132" y="230" width="8" height="20" fill="#0d0e0d"/>
+<text x="132" y="290" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#8a8a89">A one-line wrapper around Nat.add_comm — it compiles in Lean 4 with the standard library, nothing more claimed.</text>
+<rect x="80.5" y="76.5" width="1039" height="239" rx="12" fill="none" stroke="#c8c8c7"/>
+</g></g>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#0d0e0d" stroke-opacity=".18"/></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+<title id="t">Currently learning · 正在学习</title>
+<desc id="d">A terminal-style block: whoami with the current focus (audio models, signal processing, unified multimodal models, software development); the toolkit Python, Rust, Lean; currently learning those topics; and the public projects DeskGrid and vm-file-bridge.</desc>
+<style>
+.ln{animation:rev .01s linear both}
+@keyframes rev{from{opacity:0}to{opacity:1}}
+.cur{animation:b 1s steps(2,start) infinite}@keyframes b{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="bin" width="200" height="70" patternUnits="userSpaceOnUse"><text x="0" y="8" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0100110101101110010111011001011010010110</text><text x="0" y="18" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1101001010011010111000101101001101010011</text><text x="0" y="28" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0010111011001010011101100101101001101010</text><text x="0" y="38" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1011010010110100101011001011010110100101</text><text x="0" y="48" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0110101101001011010010110100101101011010</text><text x="0" y="58" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1001011010100101101001011010010110100101</text><text x="0" y="68" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0101101001011010010110100101101001011010</text></pattern>
+<clipPath id="r"><rect width="1200" height="470" rx="18"/></clipPath>
+<clipPath id="ed"><rect x="80" y="76" width="1040" height="360" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="470" fill="#141514"/>
+<rect width="1200" height="470" fill="url(#bin)"/>
+<rect x="36" y="22" width="8" height="26" rx="2" fill="#e3e3e2"/>
+<text x="58" y="44" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f4f5f7">🖥️ Currently learning · 正在学习</text>
+<g clip-path="url(#ed)">
+<rect x="80" y="76" width="1040" height="360" fill="#0d0e0d"/>
+<rect x="80" y="76" width="1040" height="38" fill="#161716"/>
+<circle cx="104" cy="95" r="6" fill="#8a8a89"/><circle cx="126" cy="95" r="6" fill="#b0b0af"/><circle cx="148" cy="95" r="6" fill="#d4d4d3"/>
+<text x="600.0" y="100" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="13" fill="#999998">currently learning — zsh</text>
+<text class="ln" style="animation-delay:0.2s" x="108" y="146" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#e3e3e2">safarinal@github</tspan><tspan fill="#f4f5f7">:~$ </tspan><tspan fill="#c8c8c7">whoami</tspan></text>
+<text class="ln" style="animation-delay:1.3s" x="108" y="168" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">safarinal — audio models · signal processing · unified multimodal models · software development</tspan></text>
+<text class="ln" style="animation-delay:2.3s" x="108" y="190" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#e3e3e2">safarinal@github</tspan><tspan fill="#f4f5f7">:~$ </tspan><tspan fill="#c8c8c7">printf '%s\n' Python Rust Lean</tspan></text>
+<text class="ln" style="animation-delay:3.3s" x="108" y="212" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">Python</tspan></text>
+<text class="ln" style="animation-delay:3.5s" x="108" y="234" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">Rust</tspan></text>
+<text class="ln" style="animation-delay:3.7s" x="108" y="256" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">Lean</tspan></text>
+<text class="ln" style="animation-delay:4.6s" x="108" y="278" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#e3e3e2">safarinal@github</tspan><tspan fill="#f4f5f7">:~$ </tspan><tspan fill="#c8c8c7">cat currently_learning.txt</tspan></text>
+<text class="ln" style="animation-delay:5.6s" x="108" y="300" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">  • audio models</tspan></text>
+<text class="ln" style="animation-delay:5.9s" x="108" y="322" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">  • signal processing</tspan></text>
+<text class="ln" style="animation-delay:6.2s" x="108" y="344" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">  • unified multimodal models</tspan></text>
+<text class="ln" style="animation-delay:7.1s" x="108" y="366" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#e3e3e2">safarinal@github</tspan><tspan fill="#f4f5f7">:~$ </tspan><tspan fill="#c8c8c7">ls projects/</tspan></text>
+<text class="ln" style="animation-delay:8.1s" x="108" y="388" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" xml:space="preserve"><tspan fill="#b0b0af">DeskGrid/   vm-file-bridge/</tspan></text>
+<text class="ln cur" style="animation-delay:8.8s" x="108" y="410" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="15.5" fill="#e3e3e2">safarinal@github<tspan fill="#f4f5f7">:~$ </tspan><tspan fill="#f4f5f7">█</tspan></text>
+<rect x="80.5" y="76.5" width="1039" height="359" rx="12" fill="none" stroke="#2a2a29"/>
+</g></g>
+<rect x=".5" y=".5" width="1199" height="469" rx="18" fill="none" stroke="#f4f5f7" stroke-opacity=".16"/></svg>

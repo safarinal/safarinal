@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="196" viewBox="0 0 480 196" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" role="img" aria-labelledby="t d">
 <title id="t">DeskGrid</title><desc id="d">Project card for the public repository safarinal/DeskGrid.</desc>
-<style>.bar{animation:sh 4s ease-in-out infinite}@keyframes sh{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
-<rect x=".5" y=".5" width="479" height="195" rx="14" fill="#ffffff" stroke="#bcd3e8"/>
-<rect class="bar" x="1" y="1" width="6" height="194" rx="3" fill="#0284c7"/>
-<g transform="translate(26,34)"><path d="M2 2.75C2 1.78 2.78 1 3.75 1h8.5c.97 0 1.75.78 1.75 1.75v8.5A1.75 1.75 0 0 1 12.25 13H9.5v-1.5h2.75a.25.25 0 0 0 .25-.25v-8.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25V9.5H2zM2 11.5h5V15H2z" fill="#475569" transform="scale(1.1)"/></g>
-<text x="52" y="48" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#0284c7">safarinal / DeskGrid</text>
-<text x="26" y="80" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0b1220">Feather-light native Windows 11 desktop organizer:</text>
-<text x="26" y="100" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0b1220">glassy 4×4 icon windows, physics-based scrolling,</text>
-<text x="26" y="120" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0b1220">0% CPU while idle.</text>
-<rect x="26" y="132" width="57" height="22" rx="11" fill="#0284c7" fill-opacity=".12" stroke="#0284c7" stroke-opacity=".4"/>
-<text x="54" y="147" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0284c7">C++20</text>
-<rect x="91.0" y="132" width="57" height="22" rx="11" fill="#0284c7" fill-opacity=".12" stroke="#0284c7" stroke-opacity=".4"/>
-<text x="120" y="147" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0284c7">Win32</text>
-<rect x="156.0" y="132" width="79" height="22" rx="11" fill="#0284c7" fill-opacity=".12" stroke="#0284c7" stroke-opacity=".4"/>
-<text x="196" y="147" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0284c7">Direct2D</text>
-<rect x="243.2" y="132" width="146" height="22" rx="11" fill="#0284c7" fill-opacity=".12" stroke="#0284c7" stroke-opacity=".4"/>
-<text x="316" y="147" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0284c7">DirectComposition</text>
-<circle cx="32" cy="182" r="6" fill="#f34b7d"/><text x="45" y="186" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#475569">C++</text>
-<text x="458" y="186" text-anchor="end" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#475569">public · github.com/safarinal/DeskGrid</text></svg>
+<style>.bar{animation:sh 4s ease-in-out infinite}@keyframes sh{0%,100%{opacity:.45}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="bin" width="200" height="70" patternUnits="userSpaceOnUse"><text x="0" y="8" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0100110101101110010111011001011010010110</text><text x="0" y="18" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1101001010011010111000101101001101010011</text><text x="0" y="28" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0010111011001010011101100101101001101010</text><text x="0" y="38" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1011010010110100101011001011010110100101</text><text x="0" y="48" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0110101101001011010010110100101101011010</text><text x="0" y="58" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">1001011010100101101001011010010110100101</text><text x="0" y="68" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#0d0e0d" fill-opacity=".040">0101101001011010010110100101101001011010</text></pattern>
+<clipPath id="r"><rect width="480" height="210" rx="14"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="480" height="210" fill="#f7f7f8"/>
+<rect width="480" height="210" fill="url(#bin)"/>
+<rect x="14" y="14" width="452" height="182" rx="10" fill="#f7f7f8" fill-opacity=".84"/>
+<rect class="bar" x="0" y="0" width="6" height="210" fill="#0d0e0d"/>
+<g transform="translate(26,34)"><path d="M2 2.75C2 1.78 2.78 1 3.75 1h8.5c.97 0 1.75.78 1.75 1.75v8.5A1.75 1.75 0 0 1 12.25 13H9.5v-1.5h2.75a.25.25 0 0 0 .25-.25v-8.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25V9.5H2zM2 11.5h5V15H2z" fill="#575756" transform="scale(1.1)"/></g>
+<text x="52" y="48" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#0d0e0d">safarinal / DeskGrid</text>
+<text x="26" y="82" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0d0e0d">Feather-light native Windows 11 desktop organizer:</text>
+<text x="26" y="102" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0d0e0d">glassy 4×4 icon windows, physics-based scrolling,</text>
+<text x="26" y="122" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#0d0e0d">0% CPU while idle.</text>
+<rect x="26" y="146" width="57" height="22" rx="11" fill="#0d0e0d" fill-opacity=".10" stroke="#0d0e0d" stroke-opacity=".45"/>
+<text x="54" y="161" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0d0e0d">C++20</text>
+<rect x="91.0" y="146" width="57" height="22" rx="11" fill="#0d0e0d" fill-opacity=".10" stroke="#0d0e0d" stroke-opacity=".45"/>
+<text x="120" y="161" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0d0e0d">Win32</text>
+<rect x="156.0" y="146" width="79" height="22" rx="11" fill="#0d0e0d" fill-opacity=".10" stroke="#0d0e0d" stroke-opacity=".45"/>
+<text x="196" y="161" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0d0e0d">Direct2D</text>
+<rect x="243.2" y="146" width="146" height="22" rx="11" fill="#0d0e0d" fill-opacity=".10" stroke="#0d0e0d" stroke-opacity=".45"/>
+<text x="316" y="161" text-anchor="middle" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="11.5" fill="#0d0e0d">DirectComposition</text>
+<circle cx="32" cy="194" r="6" fill="#f34b7d"/><text x="45" y="199" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#575756">C++</text>
+<text x="458" y="199" text-anchor="end" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#575756">public · github.com/safarinal/DeskGrid</text>
+</g><rect x=".5" y=".5" width="479" height="209" rx="14" fill="none" stroke="#0d0e0d" stroke-opacity=".18"/></svg>

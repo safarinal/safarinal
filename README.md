@@ -1,6 +1,8 @@
 <!--
   Profile README for the special repository safarinal/safarinal.
   Everything in assets/ is self-made (animated SVG with CSS, dark + light variants).
+  Palette and typographic texture are taken from the current GitHub avatar
+  (anime line-art portrait filled with binary 0/1 typography, nearly pure grayscale).
   Third-party services used: readme-typing-svg, github-profile-summary-cards,
   streak-stats, shields.io, komarev (view counter), Platane/snk (via .github/workflows/snake.yml).
   The tech-stack badges are self-made (Python, Rust, Lean).
@@ -20,58 +22,61 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=0284C7&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
-  <img alt="Typing animation of current interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=E3E3E2&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=0D0E0D&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
+  <img alt="Typing animation of current interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=E3E3E2&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=40&amp;lines=Building+audio+models+and+signal-processing+pipelines;Exploring+unified+multimodal+models;Writing+in+Python%2C+Rust+and+Lean;Shipping+small%2C+complete+software+tools" />
 </picture>
 
 <p>
-  <a href="https://github.com/safarinal"><img src="https://img.shields.io/badge/GitHub-safarinal-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub: safarinal" /></a>
-  <a href="https://www.kaggle.com/goohoocoo"><img src="https://img.shields.io/badge/Kaggle-goohoocoo-20BEFF?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle: goohoocoo" /></a>
-  <img src="https://komarev.com/ghpvc/?username=safarinal&amp;style=for-the-badge&amp;color=0e7490&amp;label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/safarinal"><img src="https://img.shields.io/badge/GitHub-safarinal-0D0E0D?style=for-the-badge&amp;logo=github&amp;logoColor=F4F5F7" alt="GitHub: safarinal" /></a>
+  <a href="https://www.kaggle.com/goohoocoo"><img src="https://img.shields.io/badge/Kaggle-goohoocoo-575756?style=for-the-badge&amp;logo=kaggle&amp;logoColor=F4F5F7" alt="Kaggle: goohoocoo" /></a>
+  <img src="https://komarev.com/ghpvc/?username=safarinal&amp;style=for-the-badge&amp;color=0d0e0d&amp;label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-  <img alt="" src="assets/divider-dark.svg" width="100%" />
-</picture>
-
-## 👋 About me · 关于我
-
-I work on **audio models**, **signal processing** and **unified multimodal models**, and I like turning ideas into running software. My current toolkit is **Python**, **Rust** and **Lean**. I also build small tools — a desktop organizer and a verified file-exchange bridge for virtual machines.
-
-我做**音频模型**、**信号处理**和**多模态统一**方向的学习与开发，常用工具是 **Python**、**Rust** 和 **Lean**。也喜欢写一些小而完整的工具，比如桌面收纳和虚拟机文件交换。
-
-## 🖥️ Currently learning · 正在学习
+<!-- About, learning, stack and the Lean lemma live inside themed SVG panels.
+     Text inside a panel is not selectable; the wording is unchanged from the previous README. -->
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal-style block: audio models, signal processing, unified multimodal models; toolkit Python, Rust, Lean; public projects DeskGrid and vm-file-bridge" width="780" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg" />
+  <img alt="About me. I work on audio models, signal processing and unified multimodal models, and I like turning ideas into running software. My current toolkit is Python, Rust and Lean. I also build small tools — a desktop organizer and a verified file-exchange bridge for virtual machines. 我做音频模型、信号处理和多模态统一方向的学习与开发，常用工具是 Python、Rust 和 Lean。也喜欢写一些小而完整的工具，比如桌面收纳和虚拟机文件交换。" src="assets/about-dark.svg" width="100%" />
+</picture>
 </div>
 
-## 🧰 Tech I actually use · 技术栈
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg" />
+  <img alt="Terminal-style block: audio models, signal processing, unified multimodal models; toolkit Python, Rust, Lean; public projects DeskGrid and vm-file-bridge" src="assets/terminal-dark.svg" width="100%" />
+</picture>
+</div>
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img alt="Tech stack: Python, Rust, Lean" src="assets/stack-dark.svg" width="560" />
+  <img alt="Tech stack: Python, Rust, Lean" src="assets/stack-dark.svg" width="100%" />
 </picture>
 </div>
-
-## 📐 A small Lean lemma · 一条 Lean 引理
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lean-theorem-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/lean-theorem-light.svg" />
-  <img alt="Lean 4 lemma: theorem add_comm' (a b : Nat) : a + b = b + a := Nat.add_comm a b" src="assets/lean-theorem-dark.svg" width="780" />
+  <img alt="Lean 4 lemma: theorem add_comm' (a b : Nat) : a + b = b + a := Nat.add_comm a b" src="assets/lean-theorem-dark.svg" width="100%" />
 </picture>
 </div>
 
-## 🚀 Projects · 项目
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-projects-light.svg" />
+  <img alt="Projects · 项目" src="assets/heading-projects-dark.svg" width="100%" />
+</picture>
+</div>
 
 <table align="center">
 <tr>
@@ -100,9 +105,12 @@ I work on **audio models**, **signal processing** and **unified multimodal model
 
 <!-- TODO: add cards for other public repositories once they are published. -->
 
-## 📊 GitHub stats · 统计
-
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-stats-light.svg" />
+  <img alt="GitHub stats · 统计" src="assets/heading-stats-dark.svg" width="100%" />
+</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=safarinal&amp;theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=safarinal&amp;theme=github" />
@@ -121,15 +129,18 @@ I work on **audio models**, **signal processing** and **unified multimodal model
 </picture>
 <br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=safarinal&amp;theme=dark&amp;hide_border=true&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=safarinal&amp;theme=default&amp;hide_border=true&amp;ring=0284C7&amp;fire=0284C7&amp;currStreakLabel=0284C7" />
-  <img alt="GitHub streak for safarinal" src="https://streak-stats.demolab.com/?user=safarinal&amp;theme=dark&amp;hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=safarinal&amp;theme=dark&amp;hide_border=true&amp;ring=E3E3E2&amp;fire=E3E3E2&amp;currStreakLabel=E3E3E2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=safarinal&amp;theme=default&amp;hide_border=true&amp;ring=0D0E0D&amp;fire=0D0E0D&amp;currStreakLabel=0D0E0D" />
+  <img alt="GitHub streak for safarinal" src="https://streak-stats.demolab.com/?user=safarinal&amp;theme=dark&amp;hide_border=true&amp;ring=E3E3E2&amp;fire=E3E3E2&amp;currStreakLabel=E3E3E2" />
 </picture>
 </div>
 
-## 🐍 Contribution snake · 贡献蛇
-
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-snake-light.svg" />
+  <img alt="Contribution snake · 贡献蛇" src="assets/heading-snake-dark.svg" width="100%" />
+</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/safarinal/safarinal/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/safarinal/safarinal/output/github-snake.svg" />
@@ -137,10 +148,18 @@ I work on **audio models**, **signal processing** and **unified multimodal model
 </picture>
 </div>
 
-## 📫 Find me · 联系
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-contact-light.svg" />
+  <img alt="Find me · 联系" src="assets/heading-contact-dark.svg" width="100%" />
+</picture>
+</div>
 
-- GitHub: [@safarinal](https://github.com/safarinal)
-- Kaggle: [@goohoocoo](https://www.kaggle.com/goohoocoo)
+<ul>
+<li>GitHub: <a href="https://github.com/safarinal">@safarinal</a></li>
+<li>Kaggle: <a href="https://www.kaggle.com/goohoocoo">@goohoocoo</a></li>
+</ul>
 
 <!-- TODO: email / X / blog — add only the ones you want public. -->
 

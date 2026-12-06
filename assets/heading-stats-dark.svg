@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="📊 GitHub stats · 统计">
+<defs><pattern id="bin" width="200" height="70" patternUnits="userSpaceOnUse"><text x="0" y="8" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0100110101101110010111011001011010010110</text><text x="0" y="18" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1101001010011010111000101101001101010011</text><text x="0" y="28" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0010111011001010011101100101101001101010</text><text x="0" y="38" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1011010010110100101011001011010110100101</text><text x="0" y="48" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0110101101001011010010110100101101011010</text><text x="0" y="58" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">1001011010100101101001011010010110100101</text><text x="0" y="68" font-family="'Cascadia Code','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#f4f5f7" fill-opacity=".038">0101101001011010010110100101101001011010</text></pattern>
+<clipPath id="r"><rect width="1200" height="56" rx="14"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="56" fill="#141514"/>
+<rect width="1200" height="56" fill="url(#bin)"/>
+<rect x="28" y="16" width="8" height="24" rx="2" fill="#e3e3e2"/>
+<text x="50" y="36" font-family="'Segoe UI Variable Display','Segoe UI','Noto Sans','Noto Sans CJK SC',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f4f5f7">📊 GitHub stats · 统计</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="55" rx="14" fill="none" stroke="#f4f5f7" stroke-opacity=".16"/>
+</svg>
